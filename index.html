@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f0d">
+  <meta name="description" content="A private birthday experience, made with love.">
+  <title>A Day Made for You — Birthday Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Back to beginning"><span class="brand-mark">✳</span> THE BIRTHDAY EDITION</a>
+    <div class="top-right"><span class="top-note">A PRIVATE LITTLE WORLD</span><span class="top-line"></span><span class="top-date">MADE WITH LOVE · 01/01</span></div>
+  </header>
+
+  <main id="top">
+    <section class="screen hero active" id="welcome">
+      <div class="hero-frame"></div>
+      <div class="hero-copy-wrap">
+        <p class="eyebrow"><span class="eyebrow-line"></span> TODAY, THE WORLD CELEBRATES YOU <span class="eyebrow-line"></span></p>
+        <h1>For the one<br>who makes life<br><em>more beautiful.</em></h1>
+        <p class="hero-sub">A little surprise, wrapped in a few clicks.<br>Made especially for you. And only you.</p>
+        <button class="envelope-wrap" id="openLetter" aria-label="Open your birthday surprise">
+          <span class="envelope-shadow"></span>
+          <span class="envelope">
+            <span class="envelope-back"></span><span class="envelope-paper"><span>For you,</span><b>with love.</b></span>
+            <span class="envelope-front"></span><span class="envelope-flap"></span>
+            <span class="seal">S<span>✳</span></span>
+          </span>
+          <span class="envelope-cta">OPEN YOUR SURPRISE <span>↗</span></span>
+        </button>
+        <p class="hero-footnote"><span>✦</span> TAKE YOUR TIME. THIS IS YOUR MOMENT. <span>✦</span></p>
+      </div>
+      <div class="hero-side side-left">A LITTLE LOVE NOTE <span>—</span> VOL. 01</div>
+      <div class="hero-side side-right">ONE OF ONE <span>✳</span></div>
+      <span class="scroll-indicator">SCROLL TO FEEL THE MAGIC <span>↓</span></span>
+    </section>
+
+    <section class="screen letter-screen" id="letter">
+      <div class="section-topline"><span>CHAPTER 01</span><span>THE WORDS I WANT YOU TO KEEP</span></div>
+      <div class="letter-layout">
+        <div class="letter-aside"><span class="aside-number">01</span><span class="vertical-note">A LETTER FROM MY HEART</span><span class="aside-star">✳</span></div>
+        <article class="letter-card">
+          <div class="letter-card-top"><span>TO MY FAVOURITE PERSON</span><span>♡</span></div>
+          <div class="letter-ornament">✳</div>
+          <p class="letter-kicker">A note for your special day</p>
+          <h2>Happy Birthday,<br><em>my love.</em></h2>
+          <div class="gold-rule"><span></span> ✦ <span></span></div>
+          <p>Another year of you — and I hope this new chapter brings you every bit of happiness, peace, success and love that you deserve.</p>
+          <p>I hope you keep growing, keep smiling, and never forget how special you are. Thank you for being you. Today, I just want to make you feel celebrated in the little way I know how.</p>
+          <p>There is more waiting for you, birthday boy. So take your time, enjoy every little detail, and remember that this was made with you in mind.</p>
+          <div class="letter-sign"><span>With love, always</span><b>♡</b></div>
+          <div class="letter-card-bottom"><span>SEALED WITH LOVE</span><span>✳ &nbsp; ✳ &nbsp; ✳</span></div>
+        </article>
+        <div class="letter-aside right"><span class="aside-number">♡</span><span class="vertical-note">A DAY JUST FOR YOU</span><span class="aside-star">✧</span></div>
+      </div>
+      <button class="next-link" data-next="flower"><span class="next-small">WHEN YOU'RE READY</span><span>Step into the garden <b>↗</b></span></button>
+      <span class="page-number">02 <i>/</i> 04</span>
+    </section>
+
+    <section class="screen flower-screen" id="flower">
+      <div class="section-topline"><span>CHAPTER 02</span><span>A SMALL SYMBOL OF SOMETHING BEAUTIFUL</span></div>
+      <p class="eyebrow centered">A BOUQUET, JUST FOR YOU</p>
+      <h2 class="flower-title">A whole bouquet<br>for your <em>beautiful soul.</em></h2>
+      <div class="flower-scene">
+        <div class="flower-halo halo-a"></div><div class="flower-halo halo-b"></div>
+        <div class="flower-label label-left">GROW AT<br>YOUR OWN PACE</div>
+        <img class="real-bouquet" src="lily-bouquet.jpg" alt="A realistic bouquet of white oriental lilies wrapped in ivory paper and tied with a champagne-gold ribbon">
+        <span class="petal-float petal-one" aria-hidden="true">✿</span><span class="petal-float petal-two" aria-hidden="true">✿</span><span class="petal-float petal-three" aria-hidden="true">✧</span>
+        <div class="flower-label label-right">BEAUTY IN<br>EVERY SEASON</div>
+        <div class="flower-base"></div>
+      </div>
+      <p class="flower-caption">“A bouquet for someone who makes my world bloom.<br class="desktop"> May life always bring you beautiful things.”</p>
+      <button class="next-link" data-next="choices"><span class="next-small">ONE MORE LITTLE SURPRISE</span><span>Choose your birthday treats <b>↗</b></span></button>
+      <span class="page-number">03 <i>/</i> 04</span>
+    </section>
+
+    <section class="screen choices-screen" id="choices">
+      <div class="section-topline"><span>CHAPTER 03</span><span>THE BIRTHDAY EXPERIENCE</span></div>
+      <div class="choices-heading">
+        <p class="eyebrow centered">THE BEST PART STARTS HERE</p>
+        <h2>Your birthday.<br><em>Your rules.</em></h2>
+        <p>Two little decisions for your special day.<br>Choose carefully, birthday boy — each category gets <strong>one choice only.</strong></p>
+      </div>
+
+      <div class="choice-section">
+        <div class="choice-heading">
+          <div class="choice-heading-left"><span class="chapter-index">01</span><div><span class="micro-label">A DATE WITH GOOD FOOD</span><h3>What are we craving?</h3></div></div>
+          <span class="choose-status" id="foodStatus">0 / 1 SELECTED</span>
+        </div>
+        <div class="cards-grid food-grid" id="foodCards">
+          <button class="choice-card mystery-card" data-category="food" data-choice="Sukiya" aria-label="Reveal one surprise card for food">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>01</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="food-sukiya.jpg" alt="Sukiya surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE COMFORT PICK</span>
+                <span class="choice-name">Sukiya</span>
+                <span class="choice-desc">Japanese comfort, one bowl at a time.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+          <button class="choice-card mystery-card" data-category="food" data-choice="Sate Padang" aria-label="Reveal one surprise card for food">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>02</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="food-sate-padang.jpg" alt="Sate Padang surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE BOLD PICK</span>
+                <span class="choice-name">Sate Padang</span>
+                <span class="choice-desc">Rich sauce, smoky bites, happy hearts.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+          <button class="choice-card mystery-card" data-category="food" data-choice="Ayam Gepuk" aria-label="Reveal one surprise card for food">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>03</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="food-ayam-gepuk.jpg" alt="Ayam Gepuk surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE SPICY PICK</span>
+                <span class="choice-name">Ayam Gepuk</span>
+                <span class="choice-desc">A little heat for the birthday treat.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+          <button class="choice-card mystery-card" data-category="food" data-choice="Malatang" aria-label="Reveal one surprise card for food">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>04</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="food-malatang.jpg" alt="Malatang surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE ADVENTURE PICK</span>
+                <span class="choice-name">Malatang</span>
+                <span class="choice-desc">A bowl full of all your favourites.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="choice-divider"><span>AND THEN…</span><i>✳</i><span>ONE MORE DECISION</span></div>
+
+      <div class="choice-section shopping-section">
+        <div class="choice-heading">
+          <div class="choice-heading-left"><span class="chapter-index">02</span><div><span class="micro-label">A LITTLE SOMETHING NEW</span><h3>Where shall we shop?</h3></div></div>
+          <span class="choose-status" id="shopStatus">0 / 1 SELECTED</span>
+        </div>
+        <div class="cards-grid shop-grid" id="shopCards">
+          <button class="choice-card mystery-card" data-category="shopping" data-choice="UNIQLO" aria-label="Reveal one surprise card for shopping">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>01</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="shop-uniqlo.jpg" alt="UNIQLO surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE EVERYDAY EDIT</span>
+                <span class="choice-name">UNIQLO</span>
+                <span class="choice-desc">Clean staples. Effortless style.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+          <button class="choice-card mystery-card" data-category="shopping" data-choice="Levi's" aria-label="Reveal one surprise card for shopping">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>02</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="shop-levis.jpg" alt="Levi's surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE ICONIC EDIT</span>
+                <span class="choice-name">Levi's</span>
+                <span class="choice-desc">A classic that never goes out of style.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+          <button class="choice-card mystery-card" data-category="shopping" data-choice="BO" aria-label="Reveal one surprise card for shopping">
+            <span class="card-flip">
+              <span class="card-face card-back">
+                <span class="mystery-top"><span>YOUR LITTLE SURPRISE</span><span>03</span></span>
+                <span class="mystery-seal">?</span>
+                <span class="mystery-label">A SURPRISE<br>CHOSEN FOR YOU</span>
+                <span class="mystery-tap">TAP TO REVEAL <b>↗</b></span>
+              </span>
+              <span class="card-face card-front">
+                <span class="card-photo"><img src="shop-bo.jpg" alt="BO surprise photograph" loading="lazy"></span>
+                <span class="card-front-tag">THE DISCOVERY EDIT</span>
+                <span class="choice-name">BO</span>
+                <span class="choice-desc">Let's find something you will love.</span>
+                <span class="select-action">YOUR PICK IS LOCKED <b>♡</b></span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="final-panel" id="finalPanel" hidden>
+        <div class="final-top"><span>✳ &nbsp; THE PLAN IS SET &nbsp; ✳</span><span>JUST FOR YOU</span></div>
+        <div class="final-icon">♡</div>
+        <p class="eyebrow centered">YOUR BIRTHDAY ITINERARY</p>
+        <h3>It's a <em>date.</em></h3>
+        <p class="final-intro">The birthday boy has spoken. Here's what we're doing:</p>
+        <div class="result-line"><span><i>01</i> FOOD DATE</span><strong id="foodResult">—</strong></div>
+        <div class="result-line"><span><i>02</i> SHOPPING DATE</span><strong id="shopResult">—</strong></div>
+        <p class="final-note">Good choices. I can't wait to make these memories with you. ♡</p>
+        <a class="share-button" id="shareWhatsApp" href="#" target="_blank" rel="noopener"><span class="whatsapp-icon">↗</span> SEND YOUR PICKS TO ME <b>↗</b></a>
+        <p class="share-hint">Your message is ready — just tap send in WhatsApp.</p>
+        <div class="final-bottom">MADE WITH LOVE · SAVED IN MY HEART</div>
+      </div>
+      <footer class="footer-note"><span>✳</span> THIS LITTLE WORLD WAS MADE FOR YOU <span>♡</span></footer>
+      <span class="page-number">04 <i>/</i> 04</span>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
